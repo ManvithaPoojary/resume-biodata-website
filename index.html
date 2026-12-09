@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the resumes, biodata, academic journeys, technical skills, and achievements of our four-member Computer Science and Engineering team." />
+  <title>Our Resumes &amp; Biodata | Team Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="Team Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">TP</span>
+        <span>Team Portfolio</span>
+      </a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-nav="home">Home</a>
+        <a href="#members" class="nav-link" data-nav="members">Our Members</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-content">
+        <span class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+          </svg>
+          Student Portfolio Platform
+        </span>
+        <h1 class="hero-title">Our Resumes &amp; Biodata</h1>
+        <p class="hero-subtitle">
+          Explore the profiles, academic journeys, technical skills and achievements of our team.
+        </p>
+        <div class="hero-actions">
+          <a href="#members" class="btn btn-primary">
+            Explore Our Members
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#about" class="btn btn-outline-light">About This Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Members Section -->
+    <section id="members" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">Team Directory</span>
+          <h2 class="section-title">Our Members</h2>
+          <p class="section-subtitle">
+            Select a member card to view their detailed resume, or open their structured biodata directly.
+          </p>
+        </div>
+
+        <div class="members-grid">
+          <!-- Member 1: Medha Nayak -->
+          <article class="member-card reveal-item" data-resume-url="pages/medha-resume.html" tabindex="0">
+            <div>
+              <div class="member-card-top">
+                <div class="avatar-circle avatar-medha" aria-label="Medha Nayak initials MN">MN</div>
+                <div class="member-identity">
+                  <h3><a href="pages/medha-resume.html">Medha Nayak</a></h3>
+                  <p class="member-role">Computer Science and Engineering Student</p>
+                </div>
+              </div>
+              <p class="member-intro">
+                Computer Science and Engineering student with a 9.0 CGPA and hands-on experience in full-stack development, AI/ML, data-driven applications, and DevOps.
+              </p>
+              <div class="member-tags" aria-label="Key technical skills">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">FastAPI</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">Docker</span>
+              </div>
+            </div>
+            <div class="member-actions">
+              <a href="pages/medha-resume.html" class="btn btn-navy btn-sm">View Resume</a>
+              <a href="pages/medha-biodata.html" class="btn btn-secondary btn-sm">View Biodata</a>
+            </div>
+          </article>
+
+          <!-- Member 2: Prathik Poojary -->
+          <article class="member-card reveal-item" data-resume-url="pages/prathik-resume.html" tabindex="0">
+            <div>
+              <div class="member-card-top">
+                <div class="avatar-circle avatar-prathik" aria-label="Prathik Poojary initials PP">PP</div>
+                <div class="member-identity">
+                  <h3><a href="pages/prathik-resume.html">Prathik Poojary</a></h3>
+                  <p class="member-role">Computer Science and Engineering Student</p>
+                </div>
+              </div>
+              <p class="member-intro">
+                Computer Science Engineering student with an 8.3 CGPA passionate about software development, full-stack engineering, AI, cloud technologies and DevOps.
+              </p>
+              <div class="member-tags" aria-label="Key technical skills">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Flask</span>
+                <span class="skill-tag">FastAPI</span>
+                <span class="skill-tag">PostgreSQL</span>
+                <span class="skill-tag">Docker</span>
+              </div>
+            </div>
+            <div class="member-actions">
+              <a href="pages/prathik-resume.html" class="btn btn-navy btn-sm">View Resume</a>
+              <a href="pages/prathik-biodata.html" class="btn btn-secondary btn-sm">View Biodata</a>
+            </div>
+          </article>
+
+          <!-- Member 3: Manvitha -->
+          <article class="member-card reveal-item" data-resume-url="pages/manvitha-resume.html" tabindex="0">
+            <div>
+              <div class="member-card-top">
+                <div class="avatar-circle avatar-manvitha" aria-label="Manvitha initial M">M</div>
+                <div class="member-identity">
+                  <h3><a href="pages/manvitha-resume.html">Manvitha</a></h3>
+                  <p class="member-role">Computer Science and Engineering Student</p>
+                </div>
+              </div>
+              <p class="member-intro">
+                Motivated Computer Science and Engineering student with a strong foundation in C, Java, HTML, CSS, JavaScript and Bootstrap, skilled in front-end web development.
+              </p>
+              <div class="member-tags" aria-label="Key technical skills">
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">HTML &amp; CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Bootstrap</span>
+                <span class="skill-tag">SQL</span>
+              </div>
+            </div>
+            <div class="member-actions">
+              <a href="pages/manvitha-resume.html" class="btn btn-navy btn-sm">View Resume</a>
+              <a href="pages/manvitha-biodata.html" class="btn btn-secondary btn-sm">View Biodata</a>
+            </div>
+          </article>
+
+          <!-- Member 4: Pooja M -->
+          <article class="member-card reveal-item" data-resume-url="pages/pooja-resume.html" tabindex="0">
+            <div>
+              <div class="member-card-top">
+                <div class="avatar-circle avatar-pooja" aria-label="Pooja M initials PM">PM</div>
+                <div class="member-identity">
+                  <h3><a href="pages/pooja-resume.html">Pooja M</a></h3>
+                  <p class="member-role">Computer Science and Engineering Student</p>
+                </div>
+              </div>
+              <p class="member-intro">
+                Computer Science student at Canara Engineering College (9.3 CGPA) experienced in full-stack web development using React.js, Node.js, Express, and MongoDB.
+              </p>
+              <div class="member-tags" aria-label="Key technical skills">
+                <span class="skill-tag">React.js</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Express</span>
+                <span class="skill-tag">MongoDB</span>
+                <span class="skill-tag">AWS</span>
+              </div>
+            </div>
+            <div class="member-actions">
+              <a href="pages/pooja-resume.html" class="btn btn-navy btn-sm">View Resume</a>
+              <a href="pages/pooja-biodata.html" class="btn btn-secondary btn-sm">View Biodata</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding about-section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-eyebrow">About the Platform</span>
+          <h2 class="section-title">Structured Academic &amp; Professional Profiles</h2>
+          <p class="section-subtitle">
+            Built for Web Technology Laboratory Programming Assignment I using semantic HTML5, modern CSS3, vanilla JavaScript, and jQuery.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal-item">
+            <div class="about-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <h3>Dedicated Resume Pages</h3>
+            <p>
+              Each member has a structured resume showcasing education timelines, categorized technical skills, project architectures, internships, and certifications.
+            </p>
+          </article>
+
+          <article class="about-card reveal-item">
+            <div class="about-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <circle cx="9" cy="10" r="2"></circle>
+                <path d="M15 8h2"></path>
+                <path d="M15 12h2"></path>
+                <path d="M7 16h10"></path>
+              </svg>
+            </div>
+            <h3>Traditional Biodata Layouts</h3>
+            <p>
+              Clean, formal biodata documents presenting verified personal details, languages known, hobbies, educational qualifications, and declarations.
+            </p>
+          </article>
+
+          <article class="about-card reveal-item">
+            <div class="about-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+            </div>
+            <h3>Print-Ready &amp; Responsive</h3>
+            <p>
+              Every resume and biodata page adapts smoothly across desktop, tablet, and mobile screens, with dedicated print stylesheets for clean PDF/paper output.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">Web Technology Laboratory Assignment</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#members">Our Members</a>
+        <a href="pages/medha-resume.html">Medha</a>
+        <a href="pages/prathik-resume.html">Prathik</a>
+        <a href="pages/manvitha-resume.html">Manvitha</a>
+        <a href="pages/pooja-resume.html">Pooja</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- jQuery & Main Script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
